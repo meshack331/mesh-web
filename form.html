@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first form</title>
+    <style>
+        p{color: goldenrod;
+        background-color: black;}
+        h1{color: brown
+            ;background-color: goldenrod;}
+        title{color: royalblue;font-style: inherit;
+        text-decoration: gold;font-size: xx-small;}
+    </style>
+</head>
+<body>
+    <h1>learners information form</h1>
+    <!-- The form tag wraps everything -->
+     <form action="">
+        <!-- Text inpute -->
+         <label for="name">full name</label>
+         <input type="text" id="name" name="name">
+         <br><br>
+         <!-- email input -->
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email">
+          <br><br>
+          <!-- Dropdown menu -->
+           <label for="course">course</label>
+           <select name="course" id="course">
+            <select name="course" id="course">
+                <option value="">html</option>
+                <option value="">css</option>
+                <option value="">JavaScript</option>
+
+           </select>
+           <br><br>
+           <!-- Radio Buttons (pick one) -->
+            <p>how confident are you</p>
+            <input type="radio" id="low" name="confidence">
+            <label for="low">not yet</label>
+            <input type="radio" id="mid" name="confidence">
+            <label for="mid">getting there</label>
+            <input type="radio" id="high" name="confidence"> 
+            <label for="high">very</label>
+            <br><br>
+            <!-- check boxes(pick many) -->
+             <p>what do you want to learn</p>
+             <input type="checkbox" id="forms" name="topics">
+             <label for="forms">Forms</label>
+             <input type="checkbox" id="tables" name="topic">
+             <label for="tables">tables</label>
+             <input type="checkbox" id="links" name="topics">
+             <label for="links">links</label>
+             <br><br>
+             <!-- big text book -->
+              <label for="comments">comments:</label><br>
+              <textarea name="comments" id="comments" rows="4" cols="40"></textarea>
+              <br><br>
+              <!-- buttons -->
+               <button type="submit">submit</button>
+               <button type="reset">clear</button>
+     </form>
+</body>
+</html>
